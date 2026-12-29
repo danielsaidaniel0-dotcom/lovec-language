@@ -1,0 +1,9 @@
+name = "LoveC"
+grammar = "lovec"
+path_suffixes = ["lc"]
+line_comments = ["# ", "// "]
+tab_size = 4
+hard_tabs = false
+
+increase_indent_pattern = "^\\s*(love_fn\\b.*|love_while\\b.*|love_for\\b.*|\\?.*|otherwise\\s*)$"
+decrease_indent_pattern = "^\\s*(end|otherwise)\\b"

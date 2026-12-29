@@ -1,0 +1,15 @@
+id = "lovec-language"
+name = "LoveC Language"
+description = "LoveC language support with Tree-sitter and the LoveC Language Server."
+version = "0.1.0"
+schema_version = 1
+authors = ["Sai Aung Ye Thway"]
+repository = "https://github.com/danielsaidaniel0-dotcom/lovec-language"
+
+[language_servers.lovec-language-server]
+name = "LoveC Language Server"
+languages = ["LoveC"]
+
+[grammars.lovec]
+repository = "https://github.com/danielsaidaniel0-dotcom/tree-sitter-lovec"
+rev = "a91a0657c48d5f36b81a0ae1004f2426cf23b70d"
